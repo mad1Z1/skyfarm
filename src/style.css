@@ -1,0 +1,59 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #8fd0ff;
+  font-family: "Trebuchet MS", "Arial Rounded MT Bold", system-ui, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+#app, #app canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none; /* браузер не будет сам скроллить/зумить страницу */
+}
+.logo {
+  position: fixed;
+  top: calc(env(safe-area-inset-top) + 14px);
+  left: 16px;
+  pointer-events: none;
+  line-height: 1;
+}
+.logo-title {
+  font-size: 34px;
+  font-weight: 900;
+  color: #ffd23f;
+  -webkit-text-stroke: 2px #8a4b16;
+  text-shadow: 0 3px 0 #8a4b16, 0 6px 10px rgba(0, 0, 0, 0.25);
+  letter-spacing: 0.5px;
+}
+.logo-sub {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff6e0;
+  background: #9a5a2a;
+  border: 2px solid #6e3a14;
+  border-radius: 8px;
+}
+.hint {
+  position: fixed;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom) + 18px);
+  transform: translateX(-50%);
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #fff;
+  background: rgba(30, 70, 110, 0.55);
+  border-radius: 999px;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 1s;
+}
+.hint.hidden { opacity: 0; }
